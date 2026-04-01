@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AIR LINE PACIFIC - Viajes Increíbles</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Menú de navegación -->
+    <nav class="navbar">
+        <div class="logo-container">
+            <h2 class="logo">✈️ AIR LINE PACIFIC</h2>
+        </div>
+        <ul class="menu">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#destinos">Destinos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Sección principal (hero) -->
+    <header class="hero" id="inicio">
+        <div class="hero-content">
+            <h1>Descubre el Mundo</h1>
+            <p>Vuela con nosotros hacia destinos paradisíacos. ¡Tu aventura comienza aquí!</p>
+            <button class="btn-principal">Ver Destinos Exclusivos</button>
+        </div>
+    </header>
+
+    <!-- Sección de destinos -->
+    <section class="destinos-header">
+        <h2 id="destinos">Nuestros Destinos Estrella</h2>
+        <p>Ofertas increíbles para viajar cómodo y seguro</p>
+    </section>
+
+    <!-- Sección de servicios -->
+    <main class="servicios">
+
+        <!-- Tarjeta 1: Punta Cana -->
+        <div class="card">
+            <div class="card-image">
+                <img class="imgTarjeta" src="data:image/jpeg;base64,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3jR2Q/EarfGaLRWQUUUUAFFFFABRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUUUUAFFFFABRRRRQAUU" alt="Punta Cana" loading="lazy">
+                <div class="ribbon">OFERTA HOT</div>
+            </div>
+            <div class="card-content">
+                <h3>🏖️ Punta Cana</h3>
+                <p class="description">Playas doradas, aguas cristalinas y el paraíso caribeño te espera.</p>
+                <div class="pricing">
+                    <span class="currency">RD$</span>
+                    <span class="price">45,999</span>
+                    <span class="original-price">RD$ 59,999</span>
+                </div>
+                <button class="btn-reserva">Reservar Ahora</button>
+            </div>
+        </div>
+
+        <!-- Tarjeta 2: Cuba -->
+        <div class="card">
+            <div class="card-image">
+                <img class="imgTarjeta" src="data:image/jpeg;base64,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TtI1jCy5tVS4Jb8sJ6Dw4wMnOP0/QT+4kbmvpVzKJ2bzT4f5GVKKKKCCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigD/Z" alt="Cuba" loading="lazy">
+                <div class="ribbon special">ESPECIAL</div>
+            </div>
+            <div class="card-content">
+                <h3>🎺 Cuba</h3>
+                <p class="description">Ritmo, música y la esencia caribeña de la Isla de la Libertad.</p>
+                <div class="pricing">
+                    <span class="currency">CUP</span>
+                    <span class="price">34,500</span>
+                    <span class="original-price">CUP 45,000</span>
+                </div>
+                <button class="btn-reserva">Reservar Ahora</button>
+            </div>
+        </div>
+
+        <!-- Tarjeta 3: Jamaica -->
+        <div class="card">
+            <div class="card-image">
+                <img class="imgTarjeta" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyVArQBjnI4a2mRZ0Zo6YTtk4gAJ4PlugTUw&s" alt="Jamaica" loading="lazy">
+                <div class="ribbon premium">PREMIUM</div>
+            </div>
+            <div class="card-content">
+                <h3>🎶 Jamaica</h3>
+                <p class="description">La isla del reggae, playas eternas y cultura vibrante.</p>
+                <div class="pricing">
+                    <span class="currency">JMD</span>
+                    <span class="price">38,500</span>
+                    <span class="original-price">JMD 52,000</span>
+                </div>
+                <button class="btn-reserva">Reservar Ahora</button>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Sección de características -->
+    <section class="features">
+        <h2>¿Por qué elegirnos?</h2>
+        <div class="features-grid">
+            <div class="feature-box">
+                <span class="feature-icon">✈️</span>
+                <h4>Vuelos Directos</h4>
+                <p>Las mejores conexiones aéreas del mercado</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">🏨</span>
+                <h4>Hoteles 5⭐</h4>
+                <p>Alojamiento en resorts de lujo</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">💰</span>
+                <h4>Precios Competitivos</h4>
+                <p>Las tarifas más bajas del mercado</p>
+            </div>
+            <div class="feature-box">
+                <span class="feature-icon">🛡️</span>
+                <h4>Seguro Incluido</h4>
+                <p>Protección completa en tu viaje</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pie de página -->
+    <footer id="contacto">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>AIR LINE PACIFIC</h4>
+                <p>Tu mejor opción para viajar al Caribe</p>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <p>📞 +1-800-VUELOS-1</p>
+                <p>📧 info@airlinepacific.com</p>
+            </div>
+            <div class="footer-section">
+                <h4>Síguenos</h4>
+                <p>Facebook | Instagram | Twitter</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 AIR LINE PACIFIC - Todos los derechos reservados</p>
+        </div>
+    </footer>
+
+</body>
+</html>
